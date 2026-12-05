@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-label="GitHub analytics: 454 commits in the last 12 months across 36 repositories. Languages: PHP 60%, TypeScript 17%, JavaScript 10%, CSS 8%.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03060d"/><stop offset="1" stop-color="#070f20"/></linearGradient>
+  <radialGradient id="glow" cx="0.9" cy="0" r="0.7"><stop offset="0" stop-color="#2f7bf6" stop-opacity="0.28"/><stop offset="1" stop-color="#2f7bf6" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a0c3ff" stroke-opacity="0.06"/></pattern>
+  <clipPath id="clip"><rect width="900" height="320" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="900" height="320" fill="url(#bg)"/><rect width="900" height="320" fill="url(#grid)"/><rect width="900" height="320" fill="url(#glow)"/></g>
+<rect x="0.5" y="0.5" width="899" height="319" rx="18" fill="none" stroke="#c8deff" stroke-opacity="0.16"/>
+<rect x="24" y="24" width="184" height="122" rx="14" fill="#060c19" fill-opacity="0.9" stroke="#c8deff" stroke-opacity="0.14"/>
+<text x="44" y="78" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#8cc4ff" text-anchor="start" letter-spacing="-1">454</text>
+<text x="44" y="108" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eef4ff" text-anchor="start" >commits</text>
+<text x="44" y="128" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="start" >last 12 months</text>
+<rect x="220" y="24" width="184" height="122" rx="14" fill="#060c19" fill-opacity="0.9" stroke="#c8deff" stroke-opacity="0.14"/>
+<text x="240" y="78" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#d6e8ff" text-anchor="start" letter-spacing="-1">36</text>
+<text x="240" y="108" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eef4ff" text-anchor="start" >repositories</text>
+<text x="240" y="128" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="start" >public + private</text>
+<rect x="24" y="158" width="184" height="122" rx="14" fill="#060c19" fill-opacity="0.9" stroke="#c8deff" stroke-opacity="0.14"/>
+<text x="44" y="212" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#d6e8ff" text-anchor="start" letter-spacing="-1">17</text>
+<text x="44" y="242" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eef4ff" text-anchor="start" >new repos</text>
+<text x="44" y="262" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="start" >in 2026</text>
+<rect x="220" y="158" width="184" height="122" rx="14" fill="#060c19" fill-opacity="0.9" stroke="#c8deff" stroke-opacity="0.14"/>
+<text x="240" y="212" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#d6e8ff" text-anchor="start" letter-spacing="-1">2023</text>
+<text x="240" y="242" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#eef4ff" text-anchor="start" >building</text>
+<text x="240" y="262" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="start" >on GitHub since</text>
+<rect x="428" y="24" width="448" height="256" rx="14" fill="#060c19" fill-opacity="0.9" stroke="#c8deff" stroke-opacity="0.14"/>
+<text x="452" y="60" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#8cc4ff" text-anchor="start" letter-spacing="2">LANGUAGES · ALL REPOSITORIES</text>
+<clipPath id="bar"><rect x="452" y="80" width="400" height="12" rx="6"/></clipPath><g clip-path="url(#bar)">
+<rect x="452.0" y="80" width="241.3" height="12" fill="#8892bf"/>
+<rect x="692.8" y="80" width="67.3" height="12" fill="#3178c6"/>
+<rect x="759.6" y="80" width="40.1" height="12" fill="#f1e05a"/>
+<rect x="799.2" y="80" width="33.3" height="12" fill="#a07cdb"/>
+<rect x="832.0" y="80" width="10.1" height="12" fill="#e34c26"/>
+<rect x="841.6" y="80" width="4.5" height="12" fill="#4ade80"/>
+<rect x="845.6" y="80" width="4.1" height="12" fill="#f34b7d"/>
+<rect x="849.2" y="80" width="3.3" height="12" fill="#5d6f8c"/>
+</g>
+<circle cx="458" cy="123" r="6" fill="#8892bf"/>
+<text x="474" y="128" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >PHP</text>
+<text x="628" y="128" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >60.2%</text>
+<circle cx="658" cy="123" r="6" fill="#3178c6"/>
+<text x="674" y="128" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >TypeScript</text>
+<text x="828" y="128" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >16.7%</text>
+<circle cx="458" cy="157" r="6" fill="#f1e05a"/>
+<text x="474" y="162" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >JavaScript</text>
+<text x="628" y="162" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >9.9%</text>
+<circle cx="658" cy="157" r="6" fill="#a07cdb"/>
+<text x="674" y="162" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >CSS</text>
+<text x="828" y="162" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >8.2%</text>
+<circle cx="458" cy="191" r="6" fill="#e34c26"/>
+<text x="474" y="196" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >HTML</text>
+<text x="628" y="196" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >2.4%</text>
+<circle cx="658" cy="191" r="6" fill="#4ade80"/>
+<text x="674" y="196" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >AL</text>
+<text x="828" y="196" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >1.0%</text>
+<circle cx="458" cy="225" r="6" fill="#f34b7d"/>
+<text x="474" y="230" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >C++</text>
+<text x="628" y="230" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >0.9%</text>
+<circle cx="658" cy="225" r="6" fill="#5d6f8c"/>
+<text x="674" y="230" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#eef4ff" text-anchor="start" >Other</text>
+<text x="828" y="230" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13" font-weight="400" fill="#9fb0c9" text-anchor="end" >0.7%</text>
+<text x="872" y="304" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11" font-weight="400" fill="#5d6f8c" text-anchor="end" >snapshot · Dec 2026 · includes private repositories</text>
+</svg>

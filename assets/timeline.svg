@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="472" viewBox="0 0 900 472" role="img" aria-label="Experience: Technical Consultant at ProService 365 (2022–now), Python Trainer at Eshraqat Elem, Campus Ambassador at Zaka.ai, B.Sc. Computer Science at Jinan University.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03060d"/><stop offset="1" stop-color="#070f20"/></linearGradient>
+  <radialGradient id="glow" cx="0.9" cy="0" r="0.7"><stop offset="0" stop-color="#2f7bf6" stop-opacity="0.28"/><stop offset="1" stop-color="#2f7bf6" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a0c3ff" stroke-opacity="0.06"/></pattern>
+  <clipPath id="clip"><rect width="900" height="472" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="900" height="472" fill="url(#bg)"/><rect width="900" height="472" fill="url(#grid)"/><rect width="900" height="472" fill="url(#glow)"/></g>
+<rect x="0.5" y="0.5" width="899" height="471" rx="18" fill="none" stroke="#c8deff" stroke-opacity="0.16"/>
+<line x1="52" y1="52" x2="52" y2="340" stroke="#8cc4ff" stroke-opacity="0.25" stroke-width="2"/>
+<circle cx="52" cy="52" r="11" fill="#4ade80" fill-opacity="0.18"><animate attributeName="r" values="7;13;7" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="52" cy="52" r="6" fill="#4ade80" stroke="#03060d" stroke-width="3"/>
+<text x="80" y="57" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#8cc4ff" text-anchor="start" letter-spacing="1.5">2022 — NOW</text>
+<text x="232" y="58" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#eef4ff" text-anchor="start" >Technical Consultant</text>
+<text x="232" y="82" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8cc4ff" text-anchor="start" >ProService 365 · Remote, Canada</text>
+<text x="232" y="105" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9fb0c9" text-anchor="start" >AL extensions, ERP implementations, Power Apps and Power Automate with Business Central.</text>
+<circle cx="52" cy="148" r="6" fill="#2f7bf6" stroke="#03060d" stroke-width="3"/>
+<text x="80" y="153" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#8cc4ff" text-anchor="start" letter-spacing="1.5">JUL — AUG 2025</text>
+<text x="232" y="154" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#eef4ff" text-anchor="start" >Python Trainer</text>
+<text x="232" y="178" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8cc4ff" text-anchor="start" >Eshraqat Elem · Tripoli, Lebanon</text>
+<text x="232" y="201" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9fb0c9" text-anchor="start" >Taught Python and programming logic to grades 10–11 through hands-on projects.</text>
+<circle cx="52" cy="244" r="6" fill="#2f7bf6" stroke="#03060d" stroke-width="3"/>
+<text x="80" y="249" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#8cc4ff" text-anchor="start" letter-spacing="1.5">2024 — 2025</text>
+<text x="232" y="250" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#eef4ff" text-anchor="start" >Campus Ambassador</text>
+<text x="232" y="274" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8cc4ff" text-anchor="start" >Zaka.ai · Jinan University</text>
+<text x="232" y="297" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9fb0c9" text-anchor="start" >Organized AI events and workshops; built and delivered introductory AI courses.</text>
+<circle cx="52" cy="340" r="6" fill="#2f7bf6" stroke="#03060d" stroke-width="3"/>
+<text x="80" y="345" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#8cc4ff" text-anchor="start" letter-spacing="1.5">2022 — 2025</text>
+<text x="232" y="346" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#eef4ff" text-anchor="start" >B.Sc. Computer Science</text>
+<text x="232" y="370" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8cc4ff" text-anchor="start" >Jinan University · Lebanon</text>
+<text x="232" y="393" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9fb0c9" text-anchor="start" >OOP, data structures, databases and web development; projects in Python and MySQL.</text>
+<line x1="28" y1="420" x2="872" y2="420" stroke="#c8deff" stroke-opacity="0.1"/>
+<text x="80" y="446" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="12" font-weight="400" fill="#5d6f8c" text-anchor="start" letter-spacing="1.5">ALSO</text>
+<text x="232" y="446" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#9fb0c9" text-anchor="start" >Alemni Foundation · Khotwa Center · AEC Alameddine</text>
+</svg>

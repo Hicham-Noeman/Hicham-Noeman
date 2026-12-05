@@ -1,4 +1,4 @@
-<a href="https://hicham-noeman.dev/">
+﻿<a href="https://hicham-noeman.dev/">
   <img src="./assets/header.svg" alt="Hicham Noeman — Technical Consultant @ ProService 365. Business Central developer building AL extensions and Power Platform solutions." width="100%">
 </a>
 
@@ -11,57 +11,31 @@
 
 ### `/ about`
 
-**Understand first. Code second.**
+> **Understand first. Code second.**<br>
+> For me, development goes far beyond writing code. It starts with understanding how a business actually works, finding the challenge behind the process, and building the right solution around it.
 
-For me, development goes far beyond writing code. It starts with understanding how a business actually works, finding the challenge behind the process, and building the right solution around it.
-
-| 3.5+ years | 7 roles | AL | B.Sc. |
-|:---:|:---:|:---:|:---:|
-| of experience | & positions | Business Central extensions | Computer Science |
+<img src="./assets/about.svg" alt="About: Technical Consultant at ProService 365 working with Business Central, AL and Power Platform. 3.5+ years of experience, 7 roles, B.Sc. Computer Science." width="100%">
 
 ### `/ expertise`
 
-| | |
-|---|---|
-| **01 · Business Central Development** | AL extensions that fit the business without breaking upgrades. |
-| **02 · ERP Implementation** | From requirements and solution design to go-live and support. |
-| **03 · Power Platform Automation** | Power Apps and Power Automate connected to Business Central. |
-| **04 · Optimization & Support** | Debugging, performance tuning and end-user support. |
+<img src="./assets/expertise.svg" alt="Expertise: 01 Business Central development, 02 ERP implementation, 03 Power Platform automation, 04 optimization and support." width="100%">
 
 ### `/ stack`
 
-**Microsoft ecosystem**<br>
-![Dynamics 365](https://img.shields.io/badge/Dynamics%20365-060c19?style=flat-square)
-![Business Central](https://img.shields.io/badge/Business%20Central-060c19?style=flat-square)
-![AL](https://img.shields.io/badge/AL-060c19?style=flat-square)
-![Power Apps](https://img.shields.io/badge/Power%20Apps-060c19?style=flat-square)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-060c19?style=flat-square)
-![Power Platform](https://img.shields.io/badge/Power%20Platform-060c19?style=flat-square)
+<img src="./assets/stack.svg" alt="Microsoft ecosystem: Dynamics 365, Business Central, AL, Power Apps, Power Automate, Power Platform. Delivery and leadership skills." width="100%">
 
-**Programming & data**<br>
-![Python](https://img.shields.io/badge/Python-060c19?style=flat-square&logo=python&logoColor=8cc4ff)
-![PHP](https://img.shields.io/badge/PHP-060c19?style=flat-square&logo=php&logoColor=8cc4ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-060c19?style=flat-square&logo=javascript&logoColor=8cc4ff)
-![TypeScript](https://img.shields.io/badge/TypeScript-060c19?style=flat-square&logo=typescript&logoColor=8cc4ff)
-![MySQL](https://img.shields.io/badge/MySQL-060c19?style=flat-square&logo=mysql&logoColor=8cc4ff)
-![Git](https://img.shields.io/badge/Git-060c19?style=flat-square&logo=git&logoColor=8cc4ff)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,ts,js,html,css,python,mysql,cpp,cloudflare,git,github,vscode,powershell,ps&perline=14&theme=dark" alt="PHP, TypeScript, JavaScript, HTML, CSS, Python, MySQL, C++, Cloudflare, Git, GitHub, VS Code, PowerShell, Photoshop">
+</p>
 
-**Delivery**<br>
-`ERP Implementation` `Requirements Analysis` `Solution Design` `Integrations` `Testing & Debugging` `Deployment` `Documentation`
+### `/ github`
+
+<img src="./assets/analytics.svg" alt="454 commits in the last 12 months across 36 repositories. Languages: PHP 60%, TypeScript 17%, JavaScript 10%, CSS 8%, HTML 2%, AL 1%, C++ 1%." width="100%">
 
 ### `/ experience`
 
-- **Technical Consultant · ProService 365** — *2022 – now · Remote, Canada*<br>
-  AL extensions, ERP implementations, and Power Apps / Power Automate integrations with Business Central.
-- **Python Trainer · Eshraqat Elem** — *Jul – Aug 2025 · Tripoli, Lebanon*<br>
-  Taught Python and programming logic to grades 10–11 through hands-on projects.
-- **Campus Ambassador · Zaka.ai** — *2024 – 2025 · Jinan University*<br>
-  Organized AI events and workshops; built and delivered introductory AI courses.
-
-**Education:** B.Sc. Computer Science, Jinan University (2022 – 2025)
-
----
+<img src="./assets/timeline.svg" alt="Experience: Technical Consultant at ProService 365 (2022–now); Python Trainer at Eshraqat Elem (2025); Campus Ambassador at Zaka.ai (2024–2025); B.Sc. Computer Science, Jinan University (2022–2025)." width="100%">
 
 <p align="center">
-  <sub>Curious by nature, always learning — and powered by tea. 🍵</sub>
+  <sub><code>// curious by nature, always learning — and powered by tea 🍵</code></sub>
 </p>
